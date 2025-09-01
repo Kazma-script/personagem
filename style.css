@@ -1,0 +1,68 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    margin: 0;
+    padding: 0;
+}
+
+.header-perfil {
+    background-color: #e74c3c;
+    text-align: center;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.header-perfil h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.perfil-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #34495e;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.perfil-imagem {
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+}
+
+.perfil-info {
+    flex: 1;
+    padding: 30px;
+}
+
+.perfil-info h2 {
+    color: #f1c40f;
+    border-bottom: 2px solid #f1c40f;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.habilidades {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.habilidade-item {
+    background-color: #34495e;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.habilidade-item h3 {
+    color: #e67e22;
+    margin-top: 0;
+}
